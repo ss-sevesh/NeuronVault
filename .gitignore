@@ -1,0 +1,11 @@
+# Personal vault notes — not committed to the repo
+NeuronVault/
+
+# Weights file resets per-user, no point versioning
+neuron_weights.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
